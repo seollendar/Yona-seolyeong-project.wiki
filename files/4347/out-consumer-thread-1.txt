@@ -1,0 +1,9 @@
+1623913993224 MessageCount: 0
+1623913994532 MessageCount: 20000 [AE]: dev75071 [container]: scnt-location[Preprocessing]  Speed(m/s) Infinity, Distance(m): 394562.32239890605, Direction: 79.14283101699345
+1623913994926 MessageCount: 30000 [AE]: dev81817 [container]: scnt-location[Preprocessing]  Speed(m/s) Infinity, Distance(m): 456175.9692610865, Direction: 258.26316761486277
+1623913995735 MessageCount: 50000 [AE]: dev64893 [container]: scnt-location[Preprocessing]  Speed(m/s) Infinity, Distance(m): 634380.067228011, Direction: 61.541626361108285
+1623913996169 MessageCount: 60000 [AE]: dev59145 [container]: scnt-location[Preprocessing]  Speed(m/s) Infinity, Distance(m): 207535.87859651184, Direction: 96.48224815283578
+1623913996575 MessageCount: 70000 [AE]: dev13591 [container]: scnt-location[Preprocessing]  Speed(m/s) 449862.23584404396, Distance(m): 449862.23584404396, Direction: 308.5339256072579
+1623913996986 MessageCount: 80000 [AE]: dev97555 [container]: scnt-location[Preprocessing]  Speed(m/s) 292558.62934709695, Distance(m): 292558.62934709695, Direction: 265.60338735014443
+1623913997376 MessageCount: 90000 [AE]: dev51218 [container]: scnt-location[Preprocessing]  Speed(m/s) 487088.74602998793, Distance(m): 487088.74602998793, Direction: 161.56493227159467
+1623913997767 MessageCount: 100000 [AE]: dev9274 [container]: scnt-location[Preprocessing]  Speed(m/s) Infinity, Distance(m): 674379.8538425285, Direction: 349.9310821163101
